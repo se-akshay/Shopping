@@ -1,0 +1,634 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Bluetooth Headphones",
+      "price": 79.99,
+      "category": "Electronics",
+      "stock": 45,
+      "description": "Premium wireless headphones with noise cancellation and 30-hour battery life.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Organic Cotton T-Shirt",
+      "price": 29.99,
+      "category": "Clothing",
+      "stock": 120,
+      "description": "Soft, breathable organic cotton t-shirt in classic fit.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Stainless Steel Water Bottle",
+      "price": 24.99,
+      "category": "Home & Kitchen",
+      "stock": 80,
+      "description": "Double-wall insulated bottle keeps drinks cold for 24 hours.",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Smart Fitness Watch",
+      "price": 199.99,
+      "category": "Electronics",
+      "stock": 30,
+      "description": "Track your health with heart rate monitor, GPS, and sleep tracking.",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Leather Messenger Bag",
+      "price": 149.99,
+      "category": "Accessories",
+      "stock": 25,
+      "description": "Handcrafted genuine leather bag with laptop compartment.",
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 6,
+      "name": "Ceramic Plant Pot Set",
+      "price": 34.99,
+      "category": "Home & Kitchen",
+      "stock": 60,
+      "description": "Set of 3 minimalist ceramic pots with drainage holes.",
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 7,
+      "name": "Running Sneakers",
+      "price": 119.99,
+      "category": "Footwear",
+      "stock": 55,
+      "description": "Lightweight running shoes with responsive cushioning.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Mechanical Keyboard",
+      "price": 89.99,
+      "category": "Electronics",
+      "stock": 40,
+      "description": "RGB mechanical keyboard with tactile switches.",
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 9,
+      "name": "Yoga Mat Premium",
+      "price": 49.99,
+      "category": "Sports",
+      "stock": 75,
+      "description": "Eco-friendly yoga mat with anti-slip surface.",
+      "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 10,
+      "name": "Scented Candle Set",
+      "price": 39.99,
+      "category": "Home & Kitchen",
+      "stock": 90,
+      "description": "Soy wax candles with essential oils.",
+      "image": "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 11,
+      "name": "Portable Bluetooth Speaker",
+      "price": 59.99,
+      "category": "Electronics",
+      "stock": 65,
+      "description": "Waterproof speaker with 360-degree sound.",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 12,
+      "name": "Denim Jacket Classic",
+      "price": 89.99,
+      "category": "Clothing",
+      "stock": 35,
+      "description": "Vintage-style denim jacket.",
+      "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 13,
+      "name": "Coffee Grinder Electric",
+      "price": 44.99,
+      "category": "Home & Kitchen",
+      "stock": 50,
+      "description": "Burr grinder with multiple grind settings.",
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 14,
+      "name": "Sunglasses Polarized",
+      "price": 69.99,
+      "category": "Accessories",
+      "stock": 85,
+      "description": "UV400 polarized sunglasses.",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 15,
+      "name": "Desk Organizer Wood",
+      "price": 32.99,
+      "category": "Office",
+      "stock": 70,
+      "description": "Bamboo desk organizer.",
+      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 16,
+      "name": "Wireless Mouse Ergonomic",
+      "price": 39.99,
+      "category": "Electronics",
+      "stock": 95,
+      "description": "Vertical ergonomic mouse.",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 17,
+      "name": "Noise Cancelling Earbuds",
+      "price": 129.99,
+      "category": "Electronics",
+      "stock": 50,
+      "description": "ANC true wireless earbuds.",
+      "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 18,
+      "name": "Gaming Chair Ergonomic",
+      "price": 249.99,
+      "category": "Furniture",
+      "stock": 20,
+      "description": "High-back ergonomic gaming chair.",
+      "image": "https://images.unsplash.com/photo-1616627457212-76d2e6a1bb42?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 19,
+      "name": "Smart LED Desk Lamp",
+      "price": 59.99,
+      "category": "Office",
+      "stock": 65,
+      "description": "Touch control LED desk lamp.",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 20,
+      "name": "Electric Kettle Stainless Steel",
+      "price": 49.99,
+      "category": "Home & Kitchen",
+      "stock": 40,
+      "description": "Fast-boil electric kettle.",
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31b?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 21,
+      "name": "Travel Backpack Pro",
+      "price": 89.99,
+      "category": "Accessories",
+      "stock": 55,
+      "description": "Water-resistant travel backpack.",
+      "image": "https://images.unsplash.com/photo-1542291026-0a5c1c0b37c4?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 22,
+      "name": "Resistance Bands Set",
+      "price": 29.99,
+      "category": "Sports",
+      "stock": 100,
+      "description": "Set of 5 resistance bands.",
+      "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07b?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 23,
+      "name": "Wireless Charging Pad",
+      "price": 34.99,
+      "category": "Electronics",
+      "stock": 85,
+      "description": "Fast Qi wireless charger.",
+      "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 24,
+      "name": "Notebook Premium Hardcover",
+      "price": 19.99,
+      "category": "Office",
+      "stock": 150,
+      "description": "Hardcover notebook for journaling.",
+      "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 25,
+      "name": "Laptop Stand Aluminum",
+      "price": 49.99,
+      "category": "Office",
+      "stock": 60,
+      "description": "Adjustable aluminum laptop stand.",
+      "image": "https://images.unsplash.com/photo-1616628182506-7d1c3b07c4e5?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 26,
+      "name": "Smart Plug WiFi",
+      "price": 24.99,
+      "category": "Electronics",
+      "stock": 110,
+      "description": "WiFi-enabled smart plug.",
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 27,
+      "name": "Air Fryer Digital",
+      "price": 129.99,
+      "category": "Home & Kitchen",
+      "stock": 35,
+      "description": "Oil-free digital air fryer.",
+      "image": "https://images.unsplash.com/photo-1612197527660-73d8a40f1c1e?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 28,
+      "name": "Winter Hoodie Unisex",
+      "price": 59.99,
+      "category": "Clothing",
+      "stock": 90,
+      "description": "Warm fleece hoodie.",
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 29,
+      "name": "Wireless Router Dual Band",
+      "price": 99.99,
+      "category": "Electronics",
+      "stock": 45,
+      "description": "High-speed dual band router.",
+      "image": "https://images.unsplash.com/photo-1597764699514-7b8b5a5faad4?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 30,
+      "name": "Office Chair Mesh",
+      "price": 179.99,
+      "category": "Furniture",
+      "stock": 28,
+      "description": "Breathable mesh office chair.",
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 31,
+      "name": "Action Camera 4K",
+      "price": 219.99,
+      "category": "Electronics",
+      "stock": 33,
+      "description": "4K waterproof action camera.",
+      "image": "https://images.unsplash.com/photo-1519183071298-a2962eadc68c?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 32,
+      "name": "Electric Toothbrush",
+      "price": 69.99,
+      "category": "Personal Care",
+      "stock": 85,
+      "description": "Rechargeable electric toothbrush.",
+      "image": "https://images.unsplash.com/photo-1588776814546-1c5d94c45a35?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 33,
+      "name": "Smart Doorbell Camera",
+      "price": 149.99,
+      "category": "Electronics",
+      "stock": 25,
+      "description": "WiFi smart doorbell with camera.",
+      "image": "https://images.unsplash.com/photo-1597764699514-7b8b5a5faad4?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 34,
+      "name": "Table Lamp Modern",
+      "price": 44.99,
+      "category": "Home & Kitchen",
+      "stock": 70,
+      "description": "Minimalist table lamp.",
+      "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 35,
+      "name": "Bluetooth Car Adapter",
+      "price": 29.99,
+      "category": "Electronics",
+      "stock": 120,
+      "description": "Hands-free car Bluetooth adapter.",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 36,
+      "name": "Smart Thermos Bottle",
+      "price": 54.99,
+      "category": "Home & Kitchen",
+      "stock": 65,
+      "description": "Temperature display thermos bottle.",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 37,
+      "name": "Running Shorts",
+      "price": 34.99,
+      "category": "Clothing",
+      "stock": 95,
+      "description": "Breathable running shorts.",
+      "image": "https://images.unsplash.com/photo-1593032457869-1a77fefc8d88?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 38,
+      "name": "Smart Scale Body Analyzer",
+      "price": 69.99,
+      "category": "Electronics",
+      "stock": 40,
+      "description": "Smart body composition scale.",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 39,
+      "name": "Desk Mat Leather",
+      "price": 39.99,
+      "category": "Office",
+      "stock": 80,
+      "description": "PU leather desk mat.",
+      "image": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 40,
+      "name": "Smartphone Tripod",
+      "price": 27.99,
+      "category": "Accessories",
+      "stock": 110,
+      "description": "Flexible smartphone tripod.",
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 41,
+      "name": "Electric Shaver",
+      "price": 89.99,
+      "category": "Personal Care",
+      "stock": 50,
+      "description": "Cordless electric shaver.",
+      "image": "https://images.unsplash.com/photo-1588776814546-1c5d94c45a35?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 42,
+      "name": "Smart Alarm Clock",
+      "price": 49.99,
+      "category": "Home & Kitchen",
+      "stock": 65,
+      "description": "LED smart alarm clock.",
+      "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 43,
+      "name": "Gaming Mouse RGB",
+      "price": 59.99,
+      "category": "Electronics",
+      "stock": 70,
+      "description": "High DPI RGB gaming mouse.",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 44,
+      "name": "Fitness Resistance Wheel",
+      "price": 34.99,
+      "category": "Sports",
+      "stock": 90,
+      "description": "Core strength exercise wheel.",
+      "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07b?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 45,
+      "name": "Mini Projector HD",
+      "price": 179.99,
+      "category": "Electronics",
+      "stock": 22,
+      "description": "Portable HD mini projector.",
+      "image": "https://images.unsplash.com/photo-1593642532400-2682810df593?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 46,
+      "name": "Laptop Sleeve 15-inch",
+      "price": 29.99,
+      "category": "Accessories",
+      "stock": 100,
+      "description": "Padded laptop sleeve.",
+      "image": "https://images.unsplash.com/photo-1583225151295-73e9db79bca6?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 47,
+      "name": "Smart Light Bulb",
+      "price": 19.99,
+      "category": "Electronics",
+      "stock": 200,
+      "description": "WiFi smart LED bulb.",
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 48,
+      "name": "Wireless Presentation Clicker",
+      "price": 39.99,
+      "category": "Office",
+      "stock": 85,
+      "description": "Presentation remote with laser pointer.",
+      "image": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 49,
+      "name": "Smart Power Strip",
+      "price": 59.99,
+      "category": "Electronics",
+      "stock": 55,
+      "description": "Smart power strip with USB ports.",
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=400&h=400&fit=crop"
+    },
+    {
+      "id": 50,
+      "name": "Premium Fountain Pen",
+      "price": 49.99,
+      "category": "Office",
+      "stock": 60,
+      "description": "Metal fountain pen with smooth ink flow.",
+      "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400&h=400&fit=crop"
+    },
+    {
+    "id": 51,
+    "name": "DSLR Camera Entry Level",
+    "price": 549.99,
+    "category": "Electronics",
+    "stock": 18,
+    "description": "Entry-level DSLR camera with 24MP sensor and full HD video recording.",
+    "image": "https://images.unsplash.com/photo-1519183071298-a2962eadc68c?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 52,
+    "name": "Wireless Over-Ear Headphones",
+    "price": 99.99,
+    "category": "Electronics",
+    "stock": 42,
+    "description": "Comfortable over-ear headphones with deep bass and long battery life.",
+    "image": "https://images.unsplash.com/photo-1518445690008-8f74c7e98b7b?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 53,
+    "name": "Minimalist Wall Clock",
+    "price": 34.99,
+    "category": "Home & Kitchen",
+    "stock": 75,
+    "description": "Silent wall clock with modern minimalist design.",
+    "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 54,
+    "name": "Gaming Headset RGB",
+    "price": 79.99,
+    "category": "Electronics",
+    "stock": 38,
+    "description": "Surround sound gaming headset with noise-canceling microphone.",
+    "image": "https://images.unsplash.com/photo-1599669454699-248893623440?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 55,
+    "name": "Office Desk Wooden",
+    "price": 299.99,
+    "category": "Furniture",
+    "stock": 12,
+    "description": "Solid wood office desk with spacious tabletop and cable management.",
+    "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 56,
+    "name": "Cookware Set Non-Stick",
+    "price": 159.99,
+    "category": "Home & Kitchen",
+    "stock": 28,
+    "description": "Premium non-stick cookware set with heat-resistant handles.",
+    "image": "https://images.unsplash.com/photo-1583778176476-4a8b02e64b41?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 57,
+    "name": "Bluetooth Soundbar",
+    "price": 199.99,
+    "category": "Electronics",
+    "stock": 22,
+    "description": "Compact soundbar with powerful bass and Bluetooth connectivity.",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 58,
+    "name": "Running Track Pants",
+    "price": 44.99,
+    "category": "Clothing",
+    "stock": 90,
+    "description": "Lightweight and breathable running track pants.",
+    "image": "https://images.unsplash.com/photo-1520975916090-3105956dac38?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 59,
+    "name": "Indoor Floor Lamp",
+    "price": 89.99,
+    "category": "Home & Kitchen",
+    "stock": 35,
+    "description": "Modern floor lamp with adjustable brightness.",
+    "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 60,
+    "name": "Tablet Stand Adjustable",
+    "price": 29.99,
+    "category": "Accessories",
+    "stock": 110,
+    "description": "Adjustable aluminum stand for tablets and phones.",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 61,
+    "name": "Smartphone Gimbal Stabilizer",
+    "price": 139.99,
+    "category": "Electronics",
+    "stock": 26,
+    "description": "3-axis handheld gimbal for smooth smartphone videos.",
+    "image": "https://images.unsplash.com/photo-1555617117-08c2f8d2e0c1?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 62,
+    "name": "Leather Office Chair",
+    "price": 229.99,
+    "category": "Furniture",
+    "stock": 15,
+    "description": "High-back leather chair with adjustable height and recline.",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 63,
+    "name": "Smart Coffee Maker",
+    "price": 189.99,
+    "category": "Home & Kitchen",
+    "stock": 20,
+    "description": "WiFi-enabled coffee maker with programmable brewing.",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 64,
+    "name": "Casual Canvas Shoes",
+    "price": 64.99,
+    "category": "Footwear",
+    "stock": 70,
+    "description": "Comfortable everyday canvas shoes with rubber sole.",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 65,
+    "name": "Wireless Security Camera",
+    "price": 119.99,
+    "category": "Electronics",
+    "stock": 34,
+    "description": "HD wireless security camera with night vision.",
+    "image": "https://images.unsplash.com/photo-1581092919531-9d5f9c5c99cb?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 66,
+    "name": "Yoga Block Cork",
+    "price": 19.99,
+    "category": "Sports",
+    "stock": 140,
+    "description": "Eco-friendly cork yoga block for better balance and support.",
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 67,
+    "name": "Smartphone Fast Charger",
+    "price": 24.99,
+    "category": "Electronics",
+    "stock": 160,
+    "description": "Fast charging adapter with USB-C support.",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 68,
+    "name": "Travel Neck Pillow Memory Foam",
+    "price": 29.99,
+    "category": "Accessories",
+    "stock": 95,
+    "description": "Memory foam neck pillow for comfortable travel.",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 69,
+    "name": "Standing Desk Converter",
+    "price": 199.99,
+    "category": "Office",
+    "stock": 18,
+    "description": "Height-adjustable standing desk converter for ergonomic work.",
+    "image": "https://images.unsplash.com/photo-1593642634443-44adaa06623a?w=400&h=400&fit=crop"
+  },
+  {
+    "id": 70,
+    "name": "Electric Hand Mixer",
+    "price": 49.99,
+    "category": "Home & Kitchen",
+    "stock": 55,
+    "description": "5-speed electric hand mixer for baking and cooking.",
+    "image": "https://images.unsplash.com/photo-1583778176476-4a8b02e64b41?w=400&h=400&fit=crop"
+  }
+  ]
+}
